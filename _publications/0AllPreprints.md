@@ -4,6 +4,8 @@ collection: publications
 category: preprints
 order: 1
 ---
+<b> &#8226; Stochastic PDE construction of some non-local or non-translation-invariant Anderson operators in the full subcritical regime</b> <br> L. F., S. Mackowiak and A. Minguella<br> <a href='https://arxiv.org/abs/2610.05391' target='_blank'>ArXiv</a>.
+<p style="margin-bottom: 0.01em;"><br></p>
 <b> &#8226; Discrete RG flow of a hierarchical singular SPDE</b> <br> L. F. and Simon Gabriel<br> <a href='https://arxiv.org/abs/2603.17177' target='_blank'>ArXiv</a>.
 <p style="margin-bottom: 0.01em;"><br></p>
 <b> &#8226; A flow approach to the generalized KPZ equation</b> <br> A. Chandra and L. F.<br> <a href='https://arxiv.org/abs/2402.03101' target='_blank'>ArXiv</a>.
